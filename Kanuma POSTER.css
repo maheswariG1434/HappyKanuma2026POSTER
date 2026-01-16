@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #fef9e7, #fdebd0);
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.poster {
+    width: 420px;
+    padding: 35px 25px;
+    background-color: #ffffff;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.poster h1 {
+    font-size: 34px;
+    color: #ca6f1e;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 16px;
+    color: #6c3483;
+    margin-bottom: 20px;
+}
+
+.line {
+    width: 90px;
+    height: 4px;
+    background-color: #27ae60;
+    margin: 0 auto 20px;
+    border-radius: 6px;
+}
+
+.message {
+    font-size: 18px;
+    color: #2c3e50;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.wishes {
+    font-size: 17px;
+    color: #1e8449;
+    font-weight: 600;
+}
+
+.from {
+    margin-top: 18px;
+    font-size: 15px;
+    color: #566573;
+}
